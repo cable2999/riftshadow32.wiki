@@ -31,6 +31,12 @@ Putting down random ideas and thoughts about future changes:
 26. Lower command count.  Collapse a bunch into use.  Collapse cast/commune etc.
 27. Better starting prompt
 28. Better starting autos
+29. Allow bots
+30. Allow multi-char up to some limit (3?)
+31. Collapse cures light etc. into mend
+32. Collapse cause light etc. into harm?
+
+
 
 
 
