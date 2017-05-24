@@ -24,4 +24,13 @@ Putting down random ideas and thoughts about future changes:
 19. Have map work on a grid system.  Every room should have a unique 3d grid location.
 20. Autospoil:  Detect non-obvious items like with holy light
 21. Don't hide info in general, but don't spoil for those that don't want.  If it is open source, wtf is the point?
+22. Nuke stat allocation on creation.  Just give max stats.
+23. Saves become more stat based?  Like 5e?
+24. Paladin paths auto give like specs (at level 1?)
+25. Pledge/autoinduct for cabals.
+26. Lower command count.  Collapse a bunch into use.  Collapse cast/commune etc.
+27. Better starting prompt
+28. Better starting autos
+
+
 
