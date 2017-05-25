@@ -20,12 +20,13 @@ Putting down random ideas and thoughts about future changes:
 15. Some way for player generated content.  Probably gold based.
 16. What is the central tension?  Is it between cabals?  How do Mob's react? etc.
 17. Make law apply to PCs and NPCs.  
-a. Works in Cimar on murder (only) https://github.com/cable2999/riftshadow32/commit/a1441f41055ab74f37459c1e8d68796aaf747075
+a. Works in Cimar with murder: https://github.com/cable2999/riftshadow32/commit/a1441f41055ab74f37459c1e8d68796aaf747075
 18. Different law progs based on city.
 19. Have map work on a grid system.  Every room should have a unique 3d grid location.
 20. Autospoil:  Detect non-obvious items like with holy light
 21. Don't hide info in general, but don't spoil for those that don't want.  If it is open source, wtf is the point.
 22. Nuke stat allocation on creation.  Just give max stats.
+a. Completed: https://github.com/cable2999/riftshadow32/commit/753dff3abdf3d18aee650040f71ef7a23ebc8a33
 23. Saves become more stat based?  Like 5e?
 24. Paladin paths auto give like specs (at level 1?)
 25. Pledge/autoinduct for cabals.
