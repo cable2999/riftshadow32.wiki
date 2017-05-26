@@ -40,8 +40,8 @@ a. Completed: https://github.com/cable2999/riftshadow32/commit/753dff3abdf3d18ae
 
 Dockerize riftshadow32:
 
-Allows for easier development/testing as anyone can more quickly spin up the container to test and develop code?
-Gets around the mysql issue by building that into the container allowing for proper git branching at container level
+* Allows for easier development/testing as anyone can more quickly spin up the container to test and develop code?
+* Gets around the mysql issue by building that into the container allowing for proper git branching at container level
 that won't fubar the database?
 
 
