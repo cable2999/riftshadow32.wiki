@@ -10,5 +10,5 @@ Reward doing stuff, especially with others, not just killing stuff.
 
 Dynamic and open world.
 
-Avoid Skinner boxes.  Avoid grind (where possible).
+Avoid Skinner boxes.  Avoid grind.
 
