@@ -11,11 +11,11 @@
 4d12 = 26
 3d16 = 25.5
 2d24 = 25
-1d49 = 25
+1d51 = 26
 
 
 SWORD    10d4
-DAGGER   2d24
+DAGGER   1d51
 SPEAR    7d7
 STAFF    6d8
 MACE     5d9
@@ -23,6 +23,6 @@ AXE      4d12
 FLAIL    3d16
 WHIP     13d3
 POLEARM  8d6
-EXOTIC   1d49
+EXOTIC   2d24
 HAND     17d2
 ```
